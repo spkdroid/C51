@@ -1,0 +1,36 @@
+{
+  "batch_id": 0,
+  "location": { "latitude": 43.653, "longitude": -79.383, "radius_km": 25.0 },
+  "offers": [
+    {
+      "offer_id": "40408",
+      "name": "Buy 2: Select TRISCUIT Crackers",
+      "image_url": "http://10.0.2.2:8080/images/40408.png",
+      "cash_back": 1.0,
+      "category": "snacks",
+      "nearest_store": {
+        "store_id": "queen-west",
+        "name": "Queen West Market",
+        "city": "Toronto",
+        "latitude": 43.6472,
+        "longitude": -79.4006,
+        "distance_km": 1.55
+      }
+    },
+    {
+      "offer_id": "35990",
+      "name": "Manitoba Harvest Hemp Hearts",
+      "image_url": "http://10.0.2.2:8080/images/35990.png",
+      "cash_back": 1.5,
+      "category": "pantry",
+      "nearest_store": {
+        "store_id": "yorkville",
+        "name": "Yorkville Grocer",
+        "city": "Toronto",
+        "latitude": 43.6709,
+        "longitude": -79.3933,
+        "distance_km": 2.13
+      }
+    }
+  ]
+}

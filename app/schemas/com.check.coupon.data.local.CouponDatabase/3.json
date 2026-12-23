@@ -1,0 +1,84 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "f3cb91fa7c323b505484eb3eec0ec1b3",
+    "entities": [
+      {
+        "tableName": "offers",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`offer_id` TEXT NOT NULL, `name` TEXT NOT NULL, `image_url` TEXT, `cash_back` REAL NOT NULL, `position` INTEGER NOT NULL, `store_name` TEXT, `store_city` TEXT, `distance_km` REAL, `category` TEXT, `store_latitude` REAL, `store_longitude` REAL, PRIMARY KEY(`offer_id`))",
+        "fields": [
+          {
+            "fieldPath": "offerId",
+            "columnName": "offer_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "imageUrl",
+            "columnName": "image_url",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "cashBack",
+            "columnName": "cash_back",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "position",
+            "columnName": "position",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "storeName",
+            "columnName": "store_name",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "storeCity",
+            "columnName": "store_city",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "distanceKm",
+            "columnName": "distance_km",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "category",
+            "columnName": "category",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "storeLatitude",
+            "columnName": "store_latitude",
+            "affinity": "REAL"
+          },
+          {
+            "fieldPath": "storeLongitude",
+            "columnName": "store_longitude",
+            "affinity": "REAL"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "offer_id"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'f3cb91fa7c323b505484eb3eec0ec1b3')"
+    ]
+  }
+}

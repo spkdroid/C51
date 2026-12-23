@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Window theme for the single Compose activity. Colours and typography come from CouponTheme. -->
+    <style name="Theme.Coupon" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Android 12+ SplashScreen API (back-ported by androidx.core:core-splashscreen). -->
+    <style name="Theme.Coupon.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Coupon</item>
+    </style>
+
+</resources>

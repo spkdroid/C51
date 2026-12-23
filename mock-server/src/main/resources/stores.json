@@ -1,0 +1,123 @@
+{
+  "stores": [
+    {
+      "store_id": "queen-west",
+      "name": "Queen West Market",
+      "city": "Toronto",
+      "latitude": 43.6472,
+      "longitude": -79.4006,
+      "offer_ids": [
+        "40408",
+        "39271",
+        "38744",
+        "41050",
+        "40655",
+        "40433",
+        "36259",
+        "39992"
+      ]
+    },
+    {
+      "store_id": "yorkville",
+      "name": "Yorkville Grocer",
+      "city": "Toronto",
+      "latitude": 43.6709,
+      "longitude": -79.3933,
+      "offer_ids": [
+        "40433",
+        "35990",
+        "40809",
+        "40854",
+        "40204",
+        "40200",
+        "38426"
+      ]
+    },
+    {
+      "store_id": "gastown",
+      "name": "Gastown Fresh",
+      "city": "Vancouver",
+      "latitude": 49.2838,
+      "longitude": -123.1088,
+      "offer_ids": [
+        "35990",
+        "34656",
+        "34655",
+        "41104",
+        "40204",
+        "40200",
+        "34393"
+      ]
+    },
+    {
+      "store_id": "kitsilano",
+      "name": "Kitsilano Market",
+      "city": "Vancouver",
+      "latitude": 49.2684,
+      "longitude": -123.1683,
+      "offer_ids": [
+        "39287",
+        "39604",
+        "34393",
+        "35990",
+        "38447"
+      ]
+    },
+    {
+      "store_id": "plateau",
+      "name": "Plateau Épicerie",
+      "city": "Montreal",
+      "latitude": 45.5225,
+      "longitude": -73.58,
+      "offer_ids": [
+        "40408",
+        "40655",
+        "39939",
+        "39992",
+        "40789",
+        "38447"
+      ]
+    },
+    {
+      "store_id": "old-port",
+      "name": "Old Port Grocer",
+      "city": "Montreal",
+      "latitude": 45.5075,
+      "longitude": -73.554,
+      "offer_ids": [
+        "39271",
+        "38744",
+        "41050",
+        "40854",
+        "36259"
+      ]
+    },
+    {
+      "store_id": "castro-street",
+      "name": "Castro Street Market",
+      "city": "Mountain View",
+      "latitude": 37.3934,
+      "longitude": -122.079,
+      "offer_ids": [
+        "40789",
+        "41104",
+        "34656",
+        "39287",
+        "38426"
+      ]
+    },
+    {
+      "store_id": "shoreline",
+      "name": "Shoreline Grocer",
+      "city": "Mountain View",
+      "latitude": 37.418,
+      "longitude": -122.088,
+      "offer_ids": [
+        "39604",
+        "40809",
+        "39939",
+        "41050"
+      ]
+    }
+  ]
+}

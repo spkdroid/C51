@@ -1,8 +1,81 @@
 <resources>
     <string name="app_name">Coupon</string>
-    <string name="launchButtonText">Launch</string>
-    <string name="empty_data">Data not available, Please switch on the internet and restart the application</string>
-    <string name="hub_title_text">Cashback Offers</string>
-    <string name="offer_image_description">OfferImage</string>
-    <string name="share">Share</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Try again</string>
+    <string name="navigate_up">Navigate up</string>
+
+    <!-- Offer list: summary card -->
+    <string name="summary_near_city">Near %1$s</string>
+    <string name="summary_near_you">Near you</string>
+    <string name="summary_all_offers">All offers</string>
+    <string name="summary_earn_up_to">Earn up to %1$s</string>
+    <!-- e.g. "14 offers at 2 stores within 25 km" -->
+    <string name="summary_nearby_detail">%1$s at %2$s within %3$d km</string>
+    <!-- e.g. "23 offers available" -->
+    <string name="summary_all_detail">%1$s available</string>
+    <plurals name="offer_count">
+        <item quantity="one">%d offer</item>
+        <item quantity="other">%d offers</item>
+    </plurals>
+    <plurals name="store_count">
+        <item quantity="one">%d store</item>
+        <item quantity="other">%d stores</item>
+    </plurals>
+
+    <!-- Offer list: filters and sorting -->
+    <string name="category_all">All</string>
+    <string name="category_pantry">Pantry</string>
+    <string name="category_snacks">Snacks</string>
+    <string name="category_health">Health</string>
+    <string name="category_household">Household</string>
+    <string name="category_personal_care">Personal care</string>
+    <string name="category_other">Other</string>
+    <string name="sort_menu_description">Sort offers, currently %1$s</string>
+    <string name="sort_featured">Featured</string>
+    <string name="sort_nearest">Nearest store</string>
+    <string name="sort_by_name">Name (A to Z)</string>
+    <string name="sort_by_cash_back_ascending">Cash back (low to high)</string>
+    <string name="sort_by_cash_back_descending">Cash back (high to low)</string>
+
+    <!-- Offer cards -->
+    <string name="cash_back_badge">%1$s back</string>
+    <string name="cash_back_label">%1$s cash back</string>
+
+    <!-- Location -->
+    <string name="location_finding">Finding offers near you…</string>
+    <string name="location_permission_title">See offers near you</string>
+    <string name="location_permission_denied">Allow location to find stores within %1$d km. You\'re seeing every offer for now.</string>
+    <string name="location_allow">Allow</string>
+    <string name="location_services_off_title">Location is off</string>
+    <string name="location_services_off">Turn it on to see offers at stores near you.</string>
+    <string name="location_turn_on">Turn on</string>
+    <string name="location_unavailable_title">Couldn\'t find your location</string>
+    <string name="location_unavailable">You\'re seeing every offer for now.</string>
+    <string name="location_try_again">Try again</string>
+
+    <!-- Empty and error states -->
+    <string name="empty_title">No offers right now</string>
+    <string name="empty_offers">New offers show up here as soon as they\'re available.</string>
+    <string name="empty_nearby_title">No offers nearby</string>
+    <string name="empty_nearby_offers">None of the stores within %1$d km have offers right now.</string>
+    <string name="error_title">Couldn\'t load offers</string>
+    <string name="error_body">Check your connection, then try again.</string>
+    <string name="refresh_failed_showing_cache">Couldn\'t reach the server. Showing saved offers.</string>
+
+    <!-- Offer detail -->
+    <string name="offer_not_found">This offer is no longer available.</string>
+    <string name="detail_you_earn">You earn</string>
+    <string name="detail_cash_back_caption">cash back when you buy this product</string>
+    <string name="detail_nearest_store">Nearest store</string>
+    <string name="detail_store_distance">%1$s · %2$s away</string>
+    <string name="detail_no_store">Available at participating stores</string>
+    <string name="directions">Directions</string>
+    <string name="no_maps_app">No maps app found</string>
+    <string name="detail_section_title">Offer details</string>
+    <string name="detail_offer_id">Offer ID</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_cash_back">Cash back</string>
+    <string name="offer_id_label">Offer #%1$s</string>
+    <string name="share_offer">Share offer</string>
+    <string name="share_via">Share via</string>
 </resources>
